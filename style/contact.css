@@ -1,0 +1,122 @@
+:root {
+    --primary: #2563eb;
+    --secondary: #0f172a;
+    --accent: #f59e0b;
+    --light: #f8fafc;
+    --white: #ffffff;
+    --danger: #ef4444;
+    --Green500: hsl(136, 64%, 51%);
+    --Cyan400: hsl(192, 69%, 51%);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.header{
+    padding: 10px 10px;
+}
+.landing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+    background-color:#ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+    .landing img {
+        width: 30px;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 25px;
+    }
+
+    nav ul a {
+        text-decoration: none;
+        color: var(--text);
+        font-size: 18px;
+        font-weight: 500;
+    }
+    
+.landing a:hover {
+    color: var(--primary);
+}
+
+    .cart {
+        text-decoration: none;
+        color: var(--text);
+        position: relative;
+        font-size: 18px;
+        
+    }
+
+    .cart span {
+        position: absolute;
+        top: -8px;
+        right: -12px;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: red;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 11px;
+        
+    }
+
+    #menu {
+        display: none;
+        font-size: 24px;
+        cursor: pointer;
+    }
+    .contact-section{
+          background: #dbeafe;
+          padding-top: 70px;
+    }
+
+    .contact-section h1{
+        color: #2563eb;
+        padding-left: 700px;
+    }
+    .contact-section p{
+         color: #64748b;
+         font-size: 22px;
+    }
+ 
+   .trust{
+    border-radius: 20px;
+   }
+
+   
+
+
+
+
+
+
+
+
+
+
+.why {
+    padding-left: 400px;
+}
+
+
+
