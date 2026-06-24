@@ -85,7 +85,53 @@ body {
         cursor: pointer;
     }
 
+   .mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 50%;
+  /* height: 100vh; */
+background-color: #0f172a;
+  z-index: 999;
+  padding: 80px 30px;
+  transition: 0.5s ease;
+}
 
+
+
+.mobile-menu.active {
+  right: 0;
+}
+
+
+
+#closeMenu {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  color: #f4d2a0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+
+
+.mobile-links {
+  list-style: none;
+}
+
+.mobile-links li {
+  margin: 30px 0;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.mobile-links li:hover {
+  color: #f4d2a0;
+  padding-left: 10px;
+}
     .hero {
         display: flex;
         justify-content: space-between;
@@ -447,6 +493,11 @@ body {
         .features-container {
             flex-direction: column;
         }
+        
+  .mobile-links {
+    padding: 20px 15px;
+    font-style: initial;
+  }
     }
 
 
